@@ -2,6 +2,6 @@
   "station_id": "USW00013743",
   "start_date": "1995-01-01",
   "last_date": "2026-12-16",
-  "generated_utc": "2026-12-22T17:53:15Z",
+  "generated_utc": "2026-12-23T17:47:09Z",
   "notes": "If NOAA is temporarily unavailable, workflow will no-op and keep previous datasets."
 }
